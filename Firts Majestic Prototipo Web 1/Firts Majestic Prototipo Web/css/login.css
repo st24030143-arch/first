@@ -1,0 +1,273 @@
+* /TODO ESTO ES CSS DE LOGIN/ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  overflow: hidden;
+
+  background: url("../img/fm2.jpg") center center/cover no-repeat;
+}
+
+/* Fondo oscuro */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 15, 27, 0.65);
+  backdrop-filter: blur(4px);
+}
+
+/* Contenedor */
+
+.login-container {
+  position: relative;
+
+  width: 100%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 10;
+}
+
+/* Tarjeta */
+
+.login-card {
+  width: 430px;
+
+  background: rgba(23, 31, 49, 0.88);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 22px;
+
+  padding: 45px;
+
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+
+  backdrop-filter: blur(18px);
+
+  animation: fade 0.8s ease;
+}
+
+/* Animación */
+
+@keyframes fade {
+  from {
+    opacity: 0;
+
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* Logo */
+
+.logo-box {
+  width: 220px;
+  margin: 0 auto 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: none;
+  box-shadow: none;
+}
+.logo-box img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+h1 {
+  margin-top: 22px;
+
+  text-align: center;
+
+  color: white;
+
+  font-size: 31px;
+
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 10px;
+
+  text-align: center;
+
+  color: #9ca3af;
+
+  margin-bottom: 35px;
+}
+
+/* Inputs */
+
+.input-group {
+  margin-bottom: 22px;
+}
+
+.input-group label {
+  display: block;
+
+  color: #d1d5db;
+
+  margin-bottom: 8px;
+
+  font-size: 14px;
+}
+
+.input-box {
+  display: flex;
+
+  align-items: center;
+
+  background: #111827;
+
+  border: 1px solid #374151;
+
+  border-radius: 12px;
+
+  padding: 14px;
+
+  transition: 0.3s;
+}
+
+.input-box:hover {
+  border-color: #3b82f6;
+}
+
+.input-box:focus-within {
+  border-color: #3b82f6;
+
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.18);
+}
+
+.input-box i {
+  color: #9ca3af;
+
+  margin-right: 12px;
+
+  font-size: 16px;
+}
+
+.input-box input {
+  width: 100%;
+
+  background: none;
+
+  border: none;
+
+  outline: none;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+.input-box input::placeholder {
+  color: #6b7280;
+}
+
+/* Recordar */
+
+.remember {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  margin-bottom: 25px;
+
+  color: #cbd5e1;
+
+  font-size: 14px;
+}
+
+/* Botón */
+
+button {
+  width: 100%;
+
+  border: none;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  color: white;
+
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.35);
+}
+
+/* Footer */
+
+.version {
+  margin-top: 30px;
+
+  text-align: center;
+
+  color: #6b7280;
+
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+  .login-card {
+    width: 90%;
+
+    padding: 30px;
+  }
+}
+
+.logo-box {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

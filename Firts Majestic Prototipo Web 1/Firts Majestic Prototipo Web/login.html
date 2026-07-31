@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>First Majestic | Login</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <link rel="stylesheet" href="css/login.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="overlay"></div>
+
+    <div class="login-container">
+      <div class="login-card">
+        <div class="logo">
+          <div class="logo">
+            <div class="logo-box">
+              <img src="img/fmlogo.png" />
+            </div>
+
+            <h1>FIRST MAJESTIC</h1>
+
+            <p>Contract Management System</p>
+          </div>
+        </div>
+
+        <form id="loginForm">
+          <div class="input-group">
+            <label>Usuario</label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-user"></i>
+
+              <input
+                id="usuario"
+                type="text"
+                placeholder="Ingrese su usuario"
+              />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label>Contraseña</label>
+
+            <div class="input-box">
+              <i class="fa-solid fa-lock"></i>
+
+              <input
+                id="password"
+                type="password"
+                placeholder="Ingrese su contraseña"
+              />
+            </div>
+          </div>
+
+          <button type="submit">Iniciar sesión</button>
+        </form>
+
+        <div class="footer">Enterprise Edition v1.2</div>
+      </div>
+    </div>
+    <script src="js/login.js"></script>
+  </body>
+</html>
